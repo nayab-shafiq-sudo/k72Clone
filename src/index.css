@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+
+@import "tailwindcss";
+
+.font-oswald {
+  font-family: "Oswald", sans-serif;
+}
+
+.animatin-x {
+  animation-name: navlinkAnimation;
+  animation-duration: 8s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+@keyframes navlinkAnimation {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+.navlink {
+  opacity: 0;
+  transition: all ease .2s;
+}
+.navlink-parent:hover .navlink {
+  opacity: 1;
+}
